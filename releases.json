@@ -1,16 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-28T02:49:05Z",
+  "updatedAt": "2026-11-30T02:49:55Z",
   "membershipUrl": "https://community.theaiautomators.com/",
   "stable": {
-    "tag": "v0.4.1",
-    "date": "2026-11-24",
-    "summary": "A patch release on `v0.4.0`: the voice assistant builds apps and 3D scenes live on your screen while it talks you through them, a voice that knows when you have finished speaking, the Software Factory on your other projects, phone alerts straight from the app, an end to the app's long freezes on Windows, a quicker start, a stronger check for keys in your files, and a set of small fixes.",
-    "security": false,
-    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.1.md"
+    "tag": "v0.4.2",
+    "date": "2026-11-30",
+    "summary": "A patch release on `v0.4.1`: Software Factory tickets that run in a sandbox with the model and reasoning you choose, a Blueprints catalogue to install and share features, local voice and new voice personas, pages on long lists, sorts and filters that follow you to every device, browser jobs that wait for your browser, a tighter safety gate for local agents, and a set of fixes.",
+    "security": true,
+    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.2.md"
   },
-  "next": {
-    "tag": "v0.4.2-next.20261128.1",
-    "date": "2026-11-28"
-  }
+  "next": null
 }
