@@ -1,16 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-06T03:02:36Z",
+  "updatedAt": "2026-12-07T12:49:56Z",
   "membershipUrl": "https://community.theaiautomators.com/",
   "stable": {
-    "tag": "v0.4.2",
-    "date": "2026-11-30",
-    "summary": "A patch release on `v0.4.1`: Software Factory tickets that run in a sandbox with the model and reasoning you choose, a Blueprints catalogue to install and share features, local voice and new voice personas, pages on long lists, sorts and filters that follow you to every device, browser jobs that wait for your browser, a tighter safety gate for local agents, and a set of fixes.",
+    "tag": "v0.4.3",
+    "date": "2026-12-07",
+    "summary": "A patch release on `v0.4.2`: one list of your models for every model picker, Gemini Live as a second live voice with voices you can hear before you choose, pi on OpenRouter models, one safety check for every agent that has none of its own, sessions that name the model that ran them, a faster app, and a set of fixes.",
     "security": true,
-    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.2.md"
+    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.3.md"
   },
-  "next": {
-    "tag": "v0.4.3-next.20261206.1",
-    "date": "2026-12-06"
-  }
+  "next": null
 }
