@@ -1,16 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T13:53:00Z",
+  "updatedAt": "2026-12-14T02:36:17Z",
   "membershipUrl": "https://community.theaiautomators.com/",
   "stable": {
-    "tag": "v0.4.3",
-    "date": "2026-12-07",
-    "summary": "A patch release on `v0.4.2`: one list of your models for every model picker, Gemini Live as a second live voice with voices you can hear before you choose, pi on OpenRouter models, one safety check for every agent that has none of its own, sessions that name the model that ran them, a faster app, and a set of fixes.",
+    "tag": "v0.4.4",
+    "date": "2026-12-14",
+    "summary": "A patch release on `v0.4.3`: a calmer start page called the Launch point, documents you edit where you read them, drawings any page can show, the Safety check as an add-on you switch per agent, Grok Build as a new agent, three new creative blueprints, and a set of fixes.",
     "security": true,
-    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.3.md"
+    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.4.md"
   },
-  "next": {
-    "tag": "v0.4.4-next.20261213.4",
-    "date": "2026-12-13"
-  }
+  "next": null
 }
