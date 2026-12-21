@@ -1,16 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T02:45:52Z",
+  "updatedAt": "2026-12-21T17:25:31Z",
   "membershipUrl": "https://community.theaiautomators.com/",
   "stable": {
-    "tag": "v0.4.4",
-    "date": "2026-12-14",
-    "summary": "A patch release on `v0.4.3`: a calmer start page called the Launch point, documents you edit where you read them, drawings any page can show, the Safety check as an add-on you switch per agent, Grok Build as a new agent, three new creative blueprints, and a set of fixes.",
+    "tag": "v0.4.5",
+    "date": "2026-12-21",
+    "summary": "A patch release on `v0.4.4`: a Usage page that shows how much of each subscription plan is left, a voice that always thinks in a live agent session (now Codex too), your own name and logo on the app, comparison sweeps of Codex models in sandboxes, new blueprints, and a set of fixes.",
     "security": true,
-    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.4.md"
+    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.5.md"
   },
-  "next": {
-    "tag": "v0.4.5-next.20261220.1",
-    "date": "2026-12-20"
-  }
+  "next": null
 }
