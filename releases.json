@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T03:55:41Z",
+  "updatedAt": "2026-12-26T03:37:03Z",
   "membershipUrl": "https://community.theaiautomators.com/",
   "stable": {
     "tag": "v0.4.5",
@@ -10,7 +10,7 @@
     "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.5.md"
   },
   "next": {
-    "tag": "v0.4.6-next.20261225.1",
-    "date": "2026-12-25"
+    "tag": "v0.4.6-next.20261226.1",
+    "date": "2026-12-26"
   }
 }
