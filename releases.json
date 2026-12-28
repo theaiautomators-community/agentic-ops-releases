@@ -1,16 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T03:37:03Z",
+  "updatedAt": "2026-12-28T02:53:08Z",
   "membershipUrl": "https://community.theaiautomators.com/",
   "stable": {
-    "tag": "v0.4.5",
-    "date": "2026-12-21",
-    "summary": "A patch release on `v0.4.4`: a Usage page that shows how much of each subscription plan is left, a voice that always thinks in a live agent session (now Codex too), your own name and logo on the app, comparison sweeps of Codex models in sandboxes, new blueprints, and a set of fixes.",
-    "security": true,
-    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.5.md"
+    "tag": "v0.4.6",
+    "date": "2026-12-28",
+    "summary": "A patch release on `v0.4.5`: Claude Code and Codex chats that open and continue in Terminal on a Mac, Opus 5.6 and Sonnet 5.6 in the model lists, more choice of who checks your finished tickets, a lighter bell, and a set of fixes.",
+    "security": false,
+    "notesUrl": "https://github.com/theaiautomators-community/agentic-ops-releases/blob/main/notes/v0.4.6.md"
   },
-  "next": {
-    "tag": "v0.4.6-next.20261226.1",
-    "date": "2026-12-26"
-  }
+  "next": null
 }
